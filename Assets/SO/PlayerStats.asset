@@ -16,7 +16,7 @@ MonoBehaviour:
   healthLevel: 1
   maxHealthUpgrades: 10
   baseHealth: 150
-  healthPerUpgrade: 10
+  healthPerUpgrade: 20
   speedLevel: 1
   maxSpeedUpgrades: 5
   baseSpeed: 5

@@ -19,11 +19,7 @@ public class OptionUI : MonoBehaviour
             return;
         }
 
-        masterSlider.value = Mathf.Clamp(
-            PlayerPrefs.GetFloat("MasterVolume", 0.5f),
-            masterSlider.minValue,
-            masterSlider.maxValue
-        );
+        masterSlider.value = Mathf.Clamp(PlayerPrefs.GetFloat("MasterVolume", 0.5f),masterSlider.minValue,masterSlider.maxValue);
 
         sfxSlider.value = Mathf.Clamp(
             PlayerPrefs.GetFloat("SFXVolume", 1f),

@@ -1,3 +1,4 @@
+using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.Audio;
 
@@ -6,7 +7,6 @@ public class SoundMixerManager : MonoBehaviour
     public static SoundMixerManager Instance { get; private set; }
 
     [SerializeField] private AudioMixer audioMixer;
-
     private void Awake()
     {
         if (audioMixer == null)
